@@ -1,0 +1,4 @@
+interface:
+  display_name: "İnsansı"
+  short_description: "Türkçe yapay zekâ metnini insan sesine çevirir"
+  default_prompt: "Use $insansi to rewrite this Turkish text in my voice without changing its facts."

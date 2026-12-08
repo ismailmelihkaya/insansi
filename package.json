@@ -1,0 +1,11 @@
+{
+  "name": "insansi",
+  "private": true,
+  "description": "Yapay zekâ kokan Türkçe metni, söylediğini değiştirmeden insan yazmış gibi yeniden yazar.",
+  "license": "MIT",
+  "repository": "github:ismailmelihkaya/insansi",
+  "keywords": ["pi-package"],
+  "pi": {
+    "skills": ["./"]
+  }
+}

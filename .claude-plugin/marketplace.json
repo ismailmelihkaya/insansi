@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "insansi",
+  "owner": {
+    "name": "ismailmelihkaya",
+    "url": "https://github.com/ismailmelihkaya"
+  },
+  "description": "İnsansı'yı Claude eklentisi olarak kurun.",
+  "plugins": [
+    {
+      "name": "insansi",
+      "source": "./",
+      "description": "Yapay zekâ kokan Türkçe metni, söylediğini değiştirmeden insan yazmış gibi yeniden yazar.",
+      "license": "MIT",
+      "keywords": ["turkish", "türkçe", "writing", "editing", "humanize", "prose"]
+    }
+  ]
+}

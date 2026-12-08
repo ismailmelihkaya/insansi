@@ -1,0 +1,14 @@
+{
+  "name": "insansi",
+  "description": "Yapay zekâ kokan Türkçe metni, söylediğini değiştirmeden insan yazmış gibi yeniden yazar.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ismailmelihkaya",
+    "url": "https://github.com/ismailmelihkaya"
+  },
+  "homepage": "https://github.com/ismailmelihkaya/insansi",
+  "repository": "https://github.com/ismailmelihkaya/insansi",
+  "license": "MIT",
+  "keywords": ["turkish", "türkçe", "writing", "editing", "humanize", "prose"],
+  "skills": ["./"]
+}
